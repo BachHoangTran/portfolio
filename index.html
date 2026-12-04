@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trần Hoàng Bách — Portfolio | Thực tập sinh Business Analyst</title>
+  <meta name="description" content="Portfolio của Trần Hoàng Bách — Sinh viên năm 2 ngành Kinh doanh số Toàn cầu (FTU, GPA 3.36/4.0), Top 5 Business Intelligence Mùa X, Senior Partnership Development Executive tại AIESEC in Vietnam, ứng tuyển thực tập Business Analyst." />
+  <meta name="author" content="Trần Hoàng Bách" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Trần Hoàng Bách — Portfolio | Business Analyst Intern" />
+  <meta property="og:description" content="Sinh viên năm 2 Kinh doanh số Toàn cầu (FTU, GPA 3.36/4.0). Top 5 Business Intelligence Mùa X, Senior Partnership Development Executive tại AIESEC in Vietnam." />
+  <meta property="og:image" content="assets/images/og-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="800" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Trần Hoàng Bách — Portfolio | Business Analyst Intern" />
+  <meta name="twitter:description" content="Sinh viên năm 2 Kinh doanh số Toàn cầu (FTU), ứng viên Thực tập Business Analyst." />
+  <meta name="twitter:image" content="assets/images/og-share.jpg" />
+
+  <!-- Minimalist Serif Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B4D3E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23F8F7F4'%3EB.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (Person) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Trần Hoàng Bách",
+      "url": "https://www.linkedin.com/in/ho%C3%A0ng-b%C3%A1ch-tr%E1%BA%A7n-267a73378/",
+      "email": "mailto:tranbachhoanginfo02072007@gmail.com",
+      "telephone": "+84397275300",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Foreign Trade University"
+      },
+      "jobTitle": "Business Analyst Intern Candidate",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hà Đông",
+        "addressRegion": "Hà Nội",
+        "addressCountry": "VN"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ho%C3%A0ng-b%C3%A1ch-tr%E1%BA%A7n-267a73378/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Chuyển đến nội dung chính</a>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Tactile Floating Header (5 streamlined links + controls) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-tag" aria-label="Trần Hoàng Bách - Trang chủ">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-serif">Bách Trần</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Điều hướng chính">
+        <a href="#about" class="nav-link" data-i18n="nav_about">Giới thiệu</a>
+        <a href="#skills" class="nav-link" data-i18n="nav_skills">Kỹ năng</a>
+        <a href="#projects" class="nav-link" data-i18n="nav_projects">Dự án</a>
+        <a href="#experience" class="nav-link" data-i18n="nav_experience">Kinh nghiệm</a>
+        <a href="#education" class="nav-link" data-i18n="nav_edu_cert">Học vấn</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Liên hệ</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="control-pill lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-option is-active" data-lang-label="vi">VI</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-option" data-lang-label="en">EN</span>
+        </button>
+
+        <button type="button" class="control-pill theme-toggle" id="themeToggle" aria-label="Chuyển chế độ sáng tối" aria-pressed="false">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="control-pill menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Điều hướng trên điện thoại">
+        <a href="#about" class="mobile-nav-link" data-i18n="nav_about">Giới thiệu</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="nav_skills">Kỹ năng</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">Dự án</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav_experience">Kinh nghiệm</a>
+        <a href="#education" class="mobile-nav-link" data-i18n="nav_education">Học vấn</a>
+        <a href="#certificates" class="mobile-nav-link" data-i18n="nav_certificates">Chứng chỉ</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">Liên hệ</a>
+        <a href="Tran-Hoang-Bach-TopCV.vn-261126.163138.pdf" download class="btn btn-primary mobile-cv-btn" data-i18n="hero_download_cv">Tải CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION (Clean Focal Hierarchy + Interactive Flip-Card Lanyard Pass) -->
+    <section class="hero-section bg-dot-grid" id="hero">
+      <div class="ambient-orb orb-hero-1" aria-hidden="true"></div>
+      <div class="ambient-orb orb-hero-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge hero-stagger-1">
+            <span class="status-pulse" aria-hidden="true">
+              <span class="status-dot"></span>
+            </span>
+            <span data-i18n="hero_badge">Sẵn sàng cho vị trí Thực tập Business Analyst</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            <span class="word-mask"><span class="word-rise" data-i18n="hero_name">Trần Hoàng Bách</span></span>
+            <svg class="hero-swash" viewBox="0 0 280 18" fill="none" aria-hidden="true">
+              <path d="M3 13C72 4 195 3 277 11" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </h1>
+
+          <p class="hero-role hero-stagger-2">
+            <span data-i18n="hero_role_prefix">Sinh viên năm 2 Kinh doanh số Toàn cầu (FTU) ·</span>
+            <span class="role-highlight" data-i18n="hero_role_target">Ứng viên Thực tập Business Analyst</span>
+          </p>
+
+          <p class="hero-lead hero-stagger-3" data-i18n="hero_intro">
+            Phân tích dữ liệu, chuẩn hóa quy trình đối ngoại B2B và ứng dụng AI để chuyển hóa insight thành kế hoạch hành động cho doanh nghiệp.
+          </p>
+
+          <div class="hero-actions hero-stagger-4">
+            <a href="Tran-Hoang-Bach-TopCV.vn-261126.163138.pdf" download class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero_download_cv">Tải CV (PDF)</span>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <span data-i18n="hero_view_projects">Khám phá dự án</span>
+              <svg class="btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-facts hero-stagger-5">
+            <div>
+              <dt data-i18n="hero_meta_school_label">Học vấn</dt>
+              <dd data-i18n="hero_meta_school_val">ĐH Ngoại thương · K64</dd>
+            </div>
+            <div>
+              <dt>GPA</dt>
+              <dd class="mono">3.36 / 4.0</dd>
+            </div>
+            <div>
+              <dt data-i18n="hero_meta_lang_label">Ngoại ngữ</dt>
+              <dd class="mono">IELTS 7.0 · HSK 3</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Studio Photograph + Interactive Lanyard ID Card (click to flip/inspect quick stats) -->
+        <div class="hero-visual" id="heroStage">
+          <div class="studio-plate-wrap">
+            <div class="plate-offset-frame" aria-hidden="true"></div>
+            <div class="studio-plate">
+              <img
+                src="assets/images/hero-studio.jpg"
+                alt="Trần Hoàng Bách làm việc cùng laptop trong không gian studio"
+                width="1400"
+                height="933"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+
+          <button type="button" class="lanyard-badge" id="lanyardBadge" aria-pressed="false" aria-label="Nhấn để lật thẻ thông tin nhanh">
+            <div class="lanyard-strap" aria-hidden="true"></div>
+            <div class="lanyard-clip" aria-hidden="true"></div>
+
+            <div class="lanyard-face lanyard-front">
+              <div class="lanyard-header">
+                <img
+                  class="lanyard-avatar"
+                  src="assets/images/lanyard-avatar.jpg"
+                  alt=""
+                  width="600"
+                  height="400"
+                />
+                <div class="lanyard-meta">
+                  <span class="lanyard-org mono">AIESEC FHN · FTU K64</span>
+                  <strong class="lanyard-role" data-i18n="lanyard_role">Senior Partnership Dev</strong>
+                </div>
+              </div>
+              <div class="lanyard-footer-row">
+                <div class="lanyard-pills mono">
+                  <span>Top 5 BI X</span>
+                  <span>MOS Excel 812</span>
+                </div>
+                <span class="lanyard-flip-hint mono" data-i18n="lanyard_flip">Lật thẻ ↻</span>
+              </div>
+            </div>
+
+            <div class="lanyard-face lanyard-back" hidden>
+              <span class="lanyard-org mono">QUICK PROFILE · 2026</span>
+              <p class="lanyard-back-line" data-i18n="lanyard_back_1">Dẫn dắt 6 thành viên đối ngoại B2B tại AIESEC FHN</p>
+              <p class="lanyard-back-line" data-i18n="lanyard_back_2">Google Colab · Claude · Vibe-coding · IELTS 7.0</p>
+              <span class="lanyard-flip-hint mono" data-i18n="lanyard_flip_back">Quay lại ↻</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Energetic Highlight Marquee Strip -->
+      <div class="ticker-strip" aria-label="Điểm nhấn hồ sơ">
+        <div class="ticker-track mono" id="tickerTrack">
+          <span>FTU K64 · GPA 3.36/4.0</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>Top 5 Business Intelligence Mùa X</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>AIESEC in Vietnam (FHN) · Team Leader</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>IELTS 7.0 · HSK 3</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>MOS Excel 812 · Word 868 · PPT 700</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>Google Colab · Claude · Vibe-coding</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>FTU K64 · GPA 3.36/4.0</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>Top 5 Business Intelligence Mùa X</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>AIESEC in Vietnam (FHN) · Team Leader</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>IELTS 7.0 · HSK 3</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>MOS Excel 812 · Word 868 · PPT 700</span>
+          <span class="ticker-sep" aria-hidden="true">✦</span>
+          <span>Google Colab · Claude · Vibe-coding</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (Interactive BA Workflow Explorer + Word Highlight) -->
+    <section class="section section-surface" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-portrait-col">
+            <div class="portrait-backdrop-dots" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/images/about-portrait.jpg"
+                alt="Ảnh chân dung Trần Hoàng Bách"
+                width="800"
+                height="1200"
+                loading="lazy"
+              />
+            </div>
+            <div class="portrait-location-tag mono">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Hà Nội · FTU K64</span>
+            </div>
+          </div>
+
+          <div class="about-narrative-col">
+            <h2 class="section-title" data-i18n="about_title">Nền tảng kinh doanh số &amp; tư duy phân tích</h2>
+
+            <p class="word-highlight-statement" id="wordHighlightStatement" data-i18n="about_statement">
+              Kết nối dữ liệu sạch, trực quan hóa thông tin và quy trình đối ngoại B2B để biến bài toán kinh doanh thành kế hoạch hành động khả thi.
+            </p>
+
+            <!-- Interactive 4-Step BA Workflow Explorer (Grounded in BI Season X experience) -->
+            <div class="workflow-explorer" aria-label="Quy trình phân tích dữ liệu thực tế">
+              <div class="workflow-tabs" role="tablist">
+                <button type="button" class="wf-tab is-active mono" role="tab" aria-selected="true" data-wf-step="0" data-i18n="wf_1">01 Làm sạch</button>
+                <button type="button" class="wf-tab mono" role="tab" aria-selected="false" data-wf-step="1" data-i18n="wf_2">02 Phân nhóm</button>
+                <button type="button" class="wf-tab mono" role="tab" aria-selected="false" data-wf-step="2" data-i18n="wf_3">03 Trực quan</button>
+                <button type="button" class="wf-tab mono" role="tab" aria-selected="false" data-wf-step="3" data-i18n="wf_4">04 Hành động</button>
+              </div>
+              <div class="workflow-detail" id="workflowDetail" role="tabpanel">
+                <span class="wf-detail-tag mono" id="wfDetailTag">Google Colab · Claude</span>
+                <p id="wfDetailText"></p>
+              </div>
+            </div>
+
+            <div class="about-prose">
+              <p data-i18n="about_p1">
+                Là sinh viên năm 2 khóa K64 ngành Kinh doanh số Toàn cầu tại Đại học Ngoại thương (GPA 3.36 / 4.0) và Lớp phó lớp hành chính, tôi rèn luyện đồng thời nền tảng quản trị số và trách nhiệm điều phối tập thể.
+              </p>
+              <p data-i18n="about_p2">
+                Tại AIESEC in Vietnam (Chi nhánh FHN) và dự án Dash for Impact, tôi phát triển từ vai trò Key Account Executive lên Senior Partnership Development Executive &amp; B2B Sales Team Leader — trực tiếp dẫn dắt đội ngũ 6 thành viên, chuẩn hóa quy trình đối ngoại và làm việc cùng các đối tác doanh nghiệp.
+              </p>
+              <p data-i18n="about_p3">
+                Kết hợp kỹ năng làm sạch, phân nhóm và trực quan hóa dữ liệu từ cuộc thi Business Intelligence (Google Colab, Claude), bộ chứng chỉ MOS Office và tư duy vận hành kết hợp AI (Vibe-coding), tôi sẵn sàng đảm nhận vai trò Thực tập sinh Business Analyst.
+              </p>
+            </div>
+
+            <dl class="about-ledger">
+              <div class="ledger-row">
+                <dt class="mono">Top 5</dt>
+                <dd data-i18n="fact_1">Chung cuộc Business Intelligence — Mùa X (Đội Nguyễn Văn Mười)</dd>
+              </div>
+              <div class="ledger-row">
+                <dt class="mono">6</dt>
+                <dd data-i18n="fact_2">Thành viên đội ngũ đối ngoại trực tiếp dẫn dắt tại AIESEC FHN</dd>
+              </div>
+              <div class="ledger-row">
+                <dt class="mono">3.36 / 4.0</dt>
+                <dd data-i18n="fact_3">GPA ngành Kinh doanh số Toàn cầu — Đại học Ngoại thương</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 class="section-title" data-i18n="skills_title">Công cụ, nghiệp vụ &amp; ngôn ngữ</h2>
+          <div class="filter-bar" role="tablist" aria-label="Lọc nhóm kỹ năng" id="skillsFilterBar">
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button type="button" class="filter-tab is-active" data-skill-filter="all" data-i18n="filter_all">Tất cả</button>
+            <button type="button" class="filter-tab" data-skill-filter="data" data-i18n="filter_data">Dữ liệu &amp; Số</button>
+            <button type="button" class="filter-tab" data-skill-filter="ops" data-i18n="filter_ops">B2B &amp; Vận hành</button>
+            <button type="button" class="filter-tab" data-skill-filter="lang" data-i18n="filter_lang">Giao tiếp &amp; Ngoại ngữ</button>
+          </div>
+        </div>
+
+        <div class="skills-ledger" id="skillsLedger">
+          <div class="skill-lane" data-skill-group="data">
+            <div class="lane-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="lane-title" data-i18n="skill_cat_1">Dữ liệu &amp; Công cụ số</h3>
+            <p class="lane-desc" data-i18n="skill_desc_1">
+              Làm sạch dữ liệu, tổng hợp bảng biểu, trực quan hóa thông tin và kết hợp AI tạo sản phẩm phù hợp đề án.
+            </p>
+            <ul class="lane-items">
+              <li><span>Microsoft Excel</span><span class="mono lane-meta">MOS 812 / 1000</span></li>
+              <li><span>Google Colab</span><span class="mono lane-meta" data-i18n="meta_data_prep">Làm sạch &amp; Phân tích</span></li>
+              <li><span>Claude</span><span class="mono lane-meta" data-i18n="meta_ai_assist">Phân tích &amp; Tạo sản phẩm</span></li>
+              <li><span>Microsoft Word</span><span class="mono lane-meta">MOS 868 / 1000</span></li>
+              <li><span>Microsoft PowerPoint</span><span class="mono lane-meta">MOS 700 / 1000</span></li>
+              <li><span>Google Workspace &amp; Zoom</span><span class="mono lane-meta" data-i18n="meta_collab">Cộng tác trực tuyến</span></li>
+              <li><span>Vibe-coding</span><span class="mono lane-meta" data-i18n="meta_vibe">Tư duy vận hành + AI</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-lane" data-skill-group="ops">
+            <div class="lane-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="lane-title" data-i18n="skill_cat_2">Kinh doanh &amp; Vận hành B2B</h3>
+            <p class="lane-desc" data-i18n="skill_desc_2">
+              Kinh nghiệm thực tế làm việc với doanh nghiệp, theo dõi quy trình đối ngoại và điều phối đội ngũ.
+            </p>
+            <ul class="lane-items">
+              <li><span data-i18n="skill_b2b">Đối ngoại doanh nghiệp (B2B)</span><span class="mono lane-meta">B2B Sales</span></li>
+              <li><span data-i18n="skill_neg">Đàm phán &amp; Gọi tài trợ</span><span class="mono lane-meta" data-i18n="meta_sponsor">Negotiation</span></li>
+              <li><span data-i18n="skill_process">Quản lý quy trình &amp; tiến độ</span><span class="mono lane-meta" data-i18n="meta_tracking">Process Tracking</span></li>
+              <li><span data-i18n="skill_partner">Phát triển đối tác</span><span class="mono lane-meta">Partnership Dev</span></li>
+              <li><span data-i18n="skill_lead">Dẫn dắt đội nhóm</span><span class="mono lane-meta" data-i18n="meta_team_size">5–6 thành viên</span></li>
+            </ul>
+          </div>
+
+          <div class="skill-lane" data-skill-group="lang">
+            <div class="lane-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3 class="lane-title" data-i18n="skill_cat_3">Giao tiếp &amp; Ngoại ngữ</h3>
+            <p class="lane-desc" data-i18n="skill_desc_3">
+              Trình bày ý tưởng mạch lạc trước đám đông, phối hợp nhóm hiệu quả và sử dụng tốt ngoại ngữ trong công việc.
+            </p>
+            <ul class="lane-items">
+              <li><span data-i18n="skill_comm">Giao tiếp linh hoạt</span><span class="mono lane-meta" data-i18n="meta_stakeholder">Xây dựng quan hệ</span></li>
+              <li><span data-i18n="skill_pres">Thuyết trình trước đám đông</span><span class="mono lane-meta" data-i18n="meta_pitch">Trình bày ý tưởng</span></li>
+              <li><span data-i18n="skill_team">Làm việc nhóm</span><span class="mono lane-meta" data-i18n="meta_cross">Phối hợp mục tiêu chung</span></li>
+              <li><span>English (ESL)</span><span class="mono lane-meta">IELTS 7.0 / 9.0</span></li>
+              <li><span data-i18n="skill_cn">Tiếng Trung</span><span class="mono lane-meta">HSK 3</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (Unified Interactive Showcase + Visual 4-Card Dock + Lightbox Zoom) -->
+    <section class="section section-surface bg-dot-grid" id="projects">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <h2 class="section-title" data-i18n="projects_title">Dự án &amp; cuộc thi tiêu biểu</h2>
+            <p class="section-subtitle" data-i18n="projects_sub">Chọn dự án bên dưới hoặc dùng phím mũi tên ← → để chuyển màn hình trình chiếu và số liệu chi tiết.</p>
+          </div>
+          <div class="stage-nav-controls">
+            <span class="stage-counter mono" id="stageCounter">01 / 04</span>
+            <button type="button" class="circle-btn" id="stagePrev" aria-label="Dự án trước">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+            <button type="button" class="circle-btn" id="stageNext" aria-label="Dự án tiếp theo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Laptop Showcase Stage -->
+        <div class="laptop-showcase" id="laptopShowcase">
+          <div class="showcase-laptop-col">
+            <div class="device-bezel">
+              <div class="device-camera" aria-hidden="true"></div>
+              <button type="button" class="device-viewport" id="stageViewport" aria-label="Phóng to ảnh màn hình dự án">
+                <img
+                  id="stageImage"
+                  src="assets/images/stage-bi-2026.jpg"
+                  alt="Trần Hoàng Bách thuyết trình trên sân khấu chung kết Business Intelligence Mùa X"
+                  width="1400"
+                  height="933"
+                />
+                <span class="zoom-pill mono" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                  <span data-i18n="zoom_hint">Phóng to</span>
+                </span>
+              </button>
+              <div class="device-lip" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <aside class="ticket-panel" id="ticketPanel" aria-live="polite">
+            <div class="ticket-notch" aria-hidden="true"></div>
+            <div class="ticket-top mono">
+              <span id="ticketBadge">Top 5 Chung cuộc</span>
+              <span id="ticketYear">2026</span>
+            </div>
+            <h3 class="ticket-title" id="ticketTitle">Cuộc thi Business Intelligence — Mùa X</h3>
+            <p class="ticket-role" id="ticketRole">Đội Nguyễn Văn Mười · Làm sạch &amp; Trực quan hóa dữ liệu</p>
+
+            <dl class="ticket-specs">
+              <div>
+                <dt data-i18n="modal_problem_label">Bài toán</dt>
+                <dd id="ticketProblem"></dd>
+              </div>
+              <div>
+                <dt data-i18n="modal_contrib_label">Đóng góp &amp; Kết quả</dt>
+                <dd id="ticketContrib"></dd>
+              </div>
+            </dl>
+
+            <ul class="tech-stack" id="ticketStack"></ul>
+          </aside>
+        </div>
+
+        <!-- Compact Synced 4-Card Dock (Zero text duplication with the Ticket above!) -->
+        <div class="projects-grid">
+          <article class="project-card is-active" data-project-id="bi-2026">
+            <button type="button" class="card-select-area" data-select-project="bi-2026">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-bi-2026.jpg"
+                  alt="Đội thi Nguyễn Văn Mười tại vòng chung kết Business Intelligence Mùa X"
+                  width="1400"
+                  height="933"
+                  loading="lazy"
+                />
+                <span class="project-badge mono" data-i18n="p1_badge">Top 5 Chung cuộc</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row mono">
+                  <span data-i18n="p1_team">Đội Nguyễn Văn Mười</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-title" data-i18n="p1_title">Cuộc thi Business Intelligence — Mùa X</h3>
+                <p class="project-oneliner" data-i18n="p1_one">
+                  Làm sạch, phân nhóm &amp; trực quan hóa dữ liệu để rút ra kế hoạch hành động cho doanh nghiệp.
+                </p>
+                <ul class="tech-stack">
+                  <li>Google Colab</li>
+                  <li>Claude</li>
+                  <li data-i18n="stack_cleaning">Làm sạch dữ liệu</li>
+                  <li data-i18n="stack_viz">Trực quan hóa</li>
+                </ul>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card" data-project-id="d4i-2026">
+            <button type="button" class="card-select-area" data-select-project="d4i-2026">
+              <div class="project-media project-media-contain">
+                <img
+                  src="assets/images/project-d4i-2026.jpg"
+                  alt="Ấn phẩm truyền thông đối tác đồng hành Cuộc thi Sáng kiến Kinh doanh Bền vững 2026"
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row mono">
+                  <span data-i18n="p2_role">Senior Partnership Dev</span>
+                  <span data-i18n="p2_badge">Đang diễn ra · 2026</span>
+                </div>
+                <h3 class="project-title" data-i18n="p2_title">Cuộc thi Sáng kiến Kinh doanh Bền vững 2026</h3>
+                <p class="project-oneliner" data-i18n="p2_one">
+                  Dẫn dắt 5 thành viên gọi tài trợ 30 triệu hiện kim &amp; gần 6 tỷ đồng hiện vật.
+                </p>
+                <ul class="tech-stack">
+                  <li data-i18n="stack_lead">Dẫn dắt nhóm (5)</li>
+                  <li data-i18n="stack_b2b">Đối ngoại B2B</li>
+                  <li data-i18n="stack_process">Quản lý quy trình</li>
+                  <li data-i18n="stack_neg">Đàm phán</li>
+                </ul>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card" data-project-id="bootcamp-2026">
+            <button type="button" class="card-select-area" data-select-project="bootcamp-2026">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-bootcamp-2026.jpg"
+                  alt="Trại hè Kinh doanh Bền vững 2026 - Business Bootcamp"
+                  width="1400"
+                  height="933"
+                  loading="lazy"
+                />
+                <span class="project-badge mono" data-i18n="p3_badge">~15M Hiện kim · ~50M Hiện vật</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row mono">
+                  <span>Key Account Executive</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-title" data-i18n="p3_title">Trại hè Kinh doanh Bền vững 2026</h3>
+                <p class="project-oneliner" data-i18n="p3_one">
+                  Trực tiếp làm việc doanh nghiệp, gọi tài trợ gần 15M hiện kim &amp; gần 50M hiện vật.
+                </p>
+                <ul class="tech-stack">
+                  <li data-i18n="stack_ka">Key Account</li>
+                  <li data-i18n="stack_b2b">Đối ngoại B2B</li>
+                  <li data-i18n="stack_neg">Đàm phán</li>
+                  <li>Google Workspace</li>
+                </ul>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card" data-project-id="d4i-2025">
+            <button type="button" class="card-select-area" data-select-project="d4i-2025">
+              <div class="project-media">
+                <img
+                  src="assets/images/project-d4i-2025.jpg"
+                  alt="Vòng chung kết Cuộc thi Sáng kiến Kinh doanh Bền vững 2025"
+                  width="1400"
+                  height="933"
+                  loading="lazy"
+                />
+                <span class="project-badge mono" data-i18n="p4_badge">~150M Hiện vật</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row mono">
+                  <span>Key Account Executive</span>
+                  <span>2025</span>
+                </div>
+                <h3 class="project-title" data-i18n="p4_title">Cuộc thi Sáng kiến Kinh doanh Bền vững 2025</h3>
+                <p class="project-oneliner" data-i18n="p4_one">
+                  Mời gọi &amp; đàm phán đối tác doanh nghiệp, đạt tài trợ hiện vật gần 150 triệu đồng.
+                </p>
+                <ul class="tech-stack">
+                  <li data-i18n="stack_b2b">Đối ngoại B2B</li>
+                  <li data-i18n="stack_neg">Đàm phán</li>
+                  <li data-i18n="stack_pres">Thuyết trình</li>
+                  <li>Microsoft Office</li>
+                </ul>
+              </div>
+            </button>
+          </article>
+        </div>
+
+        <!-- Interactive Impact Trajectory Chart (Grounded 100% in real numbers, synced with Project cards!) -->
+        <div class="impact-chart-card" aria-label="Tổng hợp thành tích qua các chương trình">
+          <div class="impact-chart-head">
+            <div>
+              <span class="impact-kicker mono" data-i18n="impact_kicker">BA DATA SNAPSHOT · 2025–2026</span>
+              <h3 class="impact-chart-title" data-i18n="impact_title">Dấu ấn thực thi &amp; kết quả tài trợ qua các dự án</h3>
+            </div>
+            <span class="impact-hint mono" data-i18n="impact_hint">Nhấn vào từng cột để xem dự án</span>
+          </div>
+          <div class="impact-bars">
+            <button type="button" class="impact-bar-item" data-jump-project="d4i-2025">
+              <div class="impact-bar-top">
+                <span class="impact-bar-name" data-i18n="imp_name_4">D4I Competition 2025</span>
+                <span class="impact-bar-val mono" data-i18n="imp_val_4">~150M Hiện vật</span>
+              </div>
+              <div class="impact-track"><span class="impact-fill" style="--w: 38%"></span></div>
+            </button>
+
+            <button type="button" class="impact-bar-item" data-jump-project="bootcamp-2026">
+              <div class="impact-bar-top">
+                <span class="impact-bar-name" data-i18n="imp_name_3">Bootcamp 2026</span>
+                <span class="impact-bar-val mono" data-i18n="imp_val_3">~15M Hiện kim · ~50M Hiện vật</span>
+              </div>
+              <div class="impact-track"><span class="impact-fill" style="--w: 52%"></span></div>
+            </button>
+
+            <button type="button" class="impact-bar-item" data-jump-project="d4i-2026">
+              <div class="impact-bar-top">
+                <span class="impact-bar-name" data-i18n="imp_name_2">D4I Competition 2026 (Lead 5)</span>
+                <span class="impact-bar-val mono" data-i18n="imp_val_2">30M Hiện kim · ~6B Hiện vật</span>
+              </div>
+              <div class="impact-track"><span class="impact-fill" style="--w: 100%"></span></div>
+            </button>
+
+            <button type="button" class="impact-bar-item is-highlight" data-jump-project="bi-2026">
+              <div class="impact-bar-top">
+                <span class="impact-bar-name" data-i18n="imp_name_1">Business Intelligence — Mùa X</span>
+                <span class="impact-bar-val mono" data-i18n="imp_val_1">Top 5 Chung cuộc</span>
+              </div>
+              <div class="impact-track"><span class="impact-fill" style="--w: 88%"></span></div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION (Interactive Progression Switcher + Timeline) -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="exp-layout">
+          <div class="exp-sticky-col">
+            <h2 class="section-title" data-i18n="exp_title">Kinh nghiệm làm việc &amp; lãnh đạo</h2>
+            <p class="exp-summary" data-i18n="exp_lead">
+              Lộ trình phát triển từ thành viên phụ trách tài trợ B2B đến vai trò quản lý quy trình và dẫn dắt đội ngũ đối ngoại tại AIESEC in Vietnam (FHN Branch) và Dash for Impact.
+            </p>
+            <div class="exp-progression-pill mono">
+              <span data-i18n="exp_prog_1">Key Account</span>
+              <span aria-hidden="true">→</span>
+              <span class="is-active-step" data-i18n="exp_prog_2">Team Leader (6)</span>
+            </div>
+          </div>
+
+          <div class="timeline-wrap" id="timelineWrap">
+            <div class="timeline-rail-bg" aria-hidden="true">
+              <div class="timeline-rail-fill" id="timelineRailFill"></div>
+            </div>
+
+            <ol class="timeline">
+              <li class="timeline-item is-current-role">
+                <div class="timeline-marker is-live" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-date mono">
+                    <span data-i18n="exp1_date">09/2026 – Hiện tại</span>
+                  </div>
+                  <h3 class="timeline-role" data-i18n="exp1_role">Senior Partnership Development Executive &amp; B2B Sales Team Leader</h3>
+                  <p class="timeline-org">AIESEC in Vietnam (FHN Branch) · Dash for Impact</p>
+                  <ul class="timeline-bullets">
+                    <li data-i18n="exp1_b1">Dẫn dắt và điều phối trực tiếp đội ngũ đối ngoại gồm 6 thành viên.</li>
+                    <li data-i18n="exp1_b2">Theo dõi, giám sát quy trình và quản lý tiến độ xuyên suốt các hoạt động đối ngoại.</li>
+                    <li data-i18n="exp1_b3">Trực tiếp tiếp cận và làm việc cùng doanh nghiệp để đồng hành, hỗ trợ dự án.</li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-card">
+                  <div class="timeline-date mono">
+                    <span data-i18n="exp2_date">11/2025 – 08/2026</span>
+                  </div>
+                  <h3 class="timeline-role" data-i18n="exp2_role">Key Account Executive &amp; Sale B2B Executive</h3>
+                  <p class="timeline-org">AIESEC in Vietnam (FHN Branch) · Dash for Impact</p>
+                  <ul class="timeline-bullets">
+                    <li data-i18n="exp2_b1">Kêu gọi tài trợ đạt 13 triệu đồng hiện kim cùng hiện vật với tổng giá trị gần 50 triệu đồng.</li>
+                    <li data-i18n="exp2_b2">Trực tiếp mời gọi, đàm phán B2B và phối hợp cùng doanh nghiệp triển khai tài trợ dự án.</li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION SECTION -->
+    <section class="section section-surface" id="education">
+      <div class="container">
+        <div class="edu-split">
+          <div>
+            <h2 class="section-title" data-i18n="edu_title">Học vấn đại học</h2>
+            <p class="edu-period mono">08/2025 – 08/2029</p>
+            <h3 class="edu-school" data-i18n="edu_school">Trường Đại học Ngoại thương (FTU)</h3>
+            <p class="edu-major" data-i18n="edu_major">Cử nhân Kinh doanh số Toàn cầu (ĐHNNQT Kinh Doanh Số)</p>
+            <ul class="edu-highlights">
+              <li data-i18n="edu_h1">Sinh viên năm 2 — Khóa K64</li>
+              <li data-i18n="edu_h2">Lớp phó lớp hành chính</li>
+            </ul>
+          </div>
+
+          <div class="edu-gpa-panel">
+            <div class="gpa-ring-wrap" aria-hidden="true">
+              <svg class="gpa-ring-svg" viewBox="0 0 120 120">
+                <circle class="gpa-ring-bg" cx="60" cy="60" r="50" />
+                <circle class="gpa-ring-arc" cx="60" cy="60" r="50" />
+              </svg>
+              <strong class="edu-gpa-val mono">3.36</strong>
+            </div>
+            <div class="gpa-text-col">
+              <span class="edu-gpa-label mono">GPA / 4.0 · FTU K64</span>
+              <span class="edu-gpa-note" data-i18n="edu_gpa_note">Kinh doanh số Toàn cầu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES SECTION -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-head-split">
+          <h2 class="section-title" data-i18n="cert_title">Chứng chỉ ngoại ngữ &amp; tin học</h2>
+          <div class="filter-bar" role="tablist" aria-label="Lọc chứng chỉ" id="certFilterBar">
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button type="button" class="filter-tab is-active" data-cert-filter="all" data-i18n="filter_all">Tất cả</button>
+            <button type="button" class="filter-tab" data-cert-filter="lang" data-i18n="cert_filter_lang">Ngoại ngữ</button>
+            <button type="button" class="filter-tab" data-cert-filter="office" data-i18n="cert_filter_office">Tin học MOS</button>
+          </div>
+        </div>
+
+        <ul class="cert-ledger" id="certLedger">
+          <li class="cert-row" data-cert-type="lang">
+            <span class="cert-year mono">2024</span>
+            <strong class="cert-title">IELTS</strong>
+            <span class="cert-cat" data-i18n="cert_tag_lang">Ngoại ngữ</span>
+            <span class="cert-result mono">7.0 / 9.0</span>
+          </li>
+          <li class="cert-row" data-cert-type="lang">
+            <span class="cert-year mono" data-i18n="cert_tag_cn">Tiếng Trung</span>
+            <strong class="cert-title">HSK 3</strong>
+            <span class="cert-cat" data-i18n="cert_tag_lang">Ngoại ngữ</span>
+            <span class="cert-result" data-i18n="cert_hsk_sub">Chứng chỉ HSK cấp 3</span>
+          </li>
+          <li class="cert-row" data-cert-type="office">
+            <span class="cert-year mono">2024</span>
+            <strong class="cert-title">MOS Microsoft Excel (Office 2019)</strong>
+            <span class="cert-cat">Microsoft Office</span>
+            <span class="cert-result mono">812 / 1000</span>
+          </li>
+          <li class="cert-row" data-cert-type="office">
+            <span class="cert-year mono">2024</span>
+            <strong class="cert-title">MOS Microsoft Word (Office 2016)</strong>
+            <span class="cert-cat">Microsoft Office</span>
+            <span class="cert-result mono">868 / 1000</span>
+          </li>
+          <li class="cert-row" data-cert-type="office">
+            <span class="cert-year mono">2023</span>
+            <strong class="cert-title">MOS Microsoft PowerPoint (Office 2016)</strong>
+            <span class="cert-cat">Microsoft Office</span>
+            <span class="cert-result mono">700 / 1000</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION (Recruiter Quick-Intent Selector + Full Contact Details) -->
+    <section class="section section-inverse" id="contact">
+      <div class="ambient-orb orb-contact" aria-hidden="true"></div>
+      <div class="container contact-container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <h2 class="section-title" data-i18n="contact_title">Sẵn sàng trao đổi cho cơ hội thực tập</h2>
+            <p class="contact-lead" data-i18n="contact_lead">
+              Rất mong được kết nối cùng anh/chị cho vị trí Thực tập sinh Business Analyst cũng như các dự án phân tích kinh doanh số.
+            </p>
+
+            <!-- Recruiter Interactive Intent Selector (builds tailored mailto link in 1 click) -->
+            <div class="intent-box">
+              <span class="intent-label mono" data-i18n="intent_label">Chọn nhanh chủ đề trao đổi:</span>
+              <div class="intent-chips" role="group" aria-label="Chủ đề liên hệ">
+                <button type="button" class="intent-chip is-active" data-intent="intern" data-i18n="intent_1">Thực tập Business Analyst</button>
+                <button type="button" class="intent-chip" data-intent="project" data-i18n="intent_2">Hợp tác dự án / Data</button>
+                <button type="button" class="intent-chip" data-intent="partner" data-i18n="intent_3">Kết nối đối ngoại</button>
+              </div>
+            </div>
+
+            <div class="contact-cta-row">
+              <a id="contactMailBtn" href="mailto:tranbachhoanginfo02072007@gmail.com?subject=Trao%20%C4%91%E1%BB%95i%20c%C6%A1%20h%E1%BB%99i%20Th%E1%BB%B1c%20t%E1%BA%ADp%20Business%20Analyst" class="btn btn-inverse-primary" data-i18n="contact_btn_email">Gửi email theo chủ đề đã chọn</a>
+              <a href="Tran-Hoang-Bach-TopCV.vn-261126.163138.pdf" download class="btn btn-inverse-secondary" data-i18n="hero_download_cv">Tải CV (PDF)</a>
+            </div>
+          </div>
+
+          <dl class="contact-list">
+            <div class="contact-item">
+              <dt data-i18n="contact_email_label">Email</dt>
+              <dd class="contact-dd-row">
+                <a class="inline-link" href="mailto:tranbachhoanginfo02072007@gmail.com">tranbachhoanginfo02072007@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="tranbachhoanginfo02072007@gmail.com" data-i18n="btn_copy">Sao chép</button>
+              </dd>
+            </div>
+
+            <div class="contact-item">
+              <dt data-i18n="contact_phone_label">Số điện thoại</dt>
+              <dd class="contact-dd-row">
+                <a class="inline-link mono" href="tel:0397275300">0397275300</a>
+                <button type="button" class="copy-btn" data-copy="0397275300" data-i18n="btn_copy">Sao chép</button>
+              </dd>
+            </div>
+
+            <div class="contact-item">
+              <dt>LinkedIn</dt>
+              <dd>
+                <a class="inline-link" href="https://www.linkedin.com/in/ho%C3%A0ng-b%C3%A1ch-tr%E1%BA%A7n-267a73378/" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/hoàng-bách-trần-267a73378
+                </a>
+              </dd>
+            </div>
+
+            <div class="contact-item">
+              <dt data-i18n="contact_address_label">Địa chỉ</dt>
+              <dd data-i18n="contact_address_val">Tòa CT1, chung cư Nam Xa La, khu đô thị Xa La, Hà Đông, Hà Nội</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">
+        <span class="brand-serif">Trần Hoàng Bách</span>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <span data-i18n="footer_role">Portfolio Thực tập sinh Business Analyst</span>
+      </p>
+      <a href="#top" class="back-top mono" data-i18n="footer_top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Fullscreen Image Lightbox -->
+  <div class="lightbox" id="imageLightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <span class="mono" id="lightboxTitle"></span>
+        <button type="button" class="circle-btn lightbox-close" id="lightboxClose" aria-label="Đóng ảnh phóng to">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Crisp Copy Feedback Toast -->
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
