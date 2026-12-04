@@ -5,7 +5,7 @@
    - Interactive 4-Step BA Workflow Explorer
    - Kinetic Laptop Showcase Stage + Lightbox Zoom + Synced Impact Bars
    - Sliding Filter Indicator (Skills & Certificates)
-   - Recruiter Intent Selector + Copy Toast
+   - Copy Toast
    ========================================================================== */
 
 const TRANSLATIONS = {
@@ -133,20 +133,42 @@ const TRANSLATIONS = {
     imp_name_1: "Business Intelligence — Mùa X",
     imp_val_1: "Top 5 Chung cuộc",
 
+    rail_hero: "Tổng quan",
+    eyebrow_about: "01 · GIỚI THIỆU",
+    eyebrow_skills: "02 · KỸ NĂNG CỐT LÕI",
+    eyebrow_projects: "03 · DỰ ÁN & CUỘC THI",
+    eyebrow_experience: "04 · KINH NGHIỆM",
+    eyebrow_education: "05 · HỌC VẤN ĐẠI HỌC",
+    eyebrow_certificates: "06 · CHỨNG CHỈ",
+    eyebrow_contact: "07 · LIÊN HỆ",
+
+    pillar_1_title: "Làm sạch & Cấu trúc hóa",
+    pillar_1_sub: "Google Colab · Excel MOS 812",
+    pillar_2_title: "Phân tích & Tối ưu quy trình",
+    pillar_2_sub: "Claude · Vibe-coding · Tracking",
+    pillar_3_title: "Đề xuất & Thuyết phục B2B",
+    pillar_3_sub: "IELTS 7.0 · Partnership Execution",
+
     exp_title: "Kinh nghiệm làm việc & lãnh đạo",
     exp_lead:
       "Lộ trình phát triển từ thành viên phụ trách tài trợ B2B đến vai trò quản lý quy trình và dẫn dắt đội ngũ đối ngoại tại AIESEC in Vietnam (FHN Branch) và Dash for Impact.",
     exp_prog_1: "Key Account",
     exp_prog_2: "Team Leader (6)",
     exp1_date: "09/2026 – Hiện tại",
+    exp1_tag: "Đang đảm nhiệm",
     exp1_role: "Senior Partnership Development Executive & B2B Sales Team Leader",
     exp1_b1: "Dẫn dắt và điều phối trực tiếp đội ngũ đối ngoại gồm 6 thành viên.",
     exp1_b2: "Theo dõi, giám sát quy trình và quản lý tiến độ xuyên suốt các hoạt động đối ngoại.",
     exp1_b3: "Trực tiếp tiếp cận và làm việc cùng doanh nghiệp để đồng hành, hỗ trợ dự án.",
+    exp1_kpi_1: "6 thành viên",
+    exp1_kpi_2: "Quản lý quy trình B2B",
     exp2_date: "11/2025 – 08/2026",
+    exp2_tag: "10 tháng",
     exp2_role: "Key Account Executive & Sale B2B Executive",
     exp2_b1: "Kêu gọi tài trợ đạt 13 triệu đồng hiện kim cùng hiện vật với tổng giá trị gần 50 triệu đồng.",
     exp2_b2: "Trực tiếp mời gọi, đàm phán B2B và phối hợp cùng doanh nghiệp triển khai tài trợ dự án.",
+    exp2_kpi_1: "13M Hiện kim",
+    exp2_kpi_2: "~50M Hiện vật",
 
     edu_title: "Học vấn đại học",
     edu_school: "Trường Đại học Ngoại thương (FTU)",
@@ -165,11 +187,7 @@ const TRANSLATIONS = {
     contact_title: "Sẵn sàng trao đổi cho cơ hội thực tập",
     contact_lead:
       "Rất mong được kết nối cùng anh/chị cho vị trí Thực tập sinh Business Analyst cũng như các dự án phân tích kinh doanh số.",
-    intent_label: "Chọn nhanh chủ đề trao đổi:",
-    intent_1: "Thực tập Business Analyst",
-    intent_2: "Hợp tác dự án / Data",
-    intent_3: "Kết nối đối ngoại",
-    contact_btn_email: "Gửi email theo chủ đề đã chọn",
+    contact_btn_email: "Gửi email",
     contact_email_label: "Email",
     contact_phone_label: "Số điện thoại",
     contact_address_label: "Địa chỉ",
@@ -308,20 +326,42 @@ const TRANSLATIONS = {
     imp_name_1: "Business Intelligence — Season X",
     imp_val_1: "Top 5 Overall",
 
+    rail_hero: "Overview",
+    eyebrow_about: "01 · ABOUT ME",
+    eyebrow_skills: "02 · CORE CAPABILITIES",
+    eyebrow_projects: "03 · PROJECTS & COMPETITIONS",
+    eyebrow_experience: "04 · EXPERIENCE",
+    eyebrow_education: "05 · EDUCATION",
+    eyebrow_certificates: "06 · CERTIFICATIONS",
+    eyebrow_contact: "07 · CONTACT",
+
+    pillar_1_title: "Clean & Structure Data",
+    pillar_1_sub: "Google Colab · Excel MOS 812",
+    pillar_2_title: "Analyze & Optimize Flows",
+    pillar_2_sub: "Claude · Vibe-coding · Tracking",
+    pillar_3_title: "Pitch & Align B2B Partners",
+    pillar_3_sub: "IELTS 7.0 · Partnership Execution",
+
     exp_title: "Work & leadership timeline",
     exp_lead:
       "Progression from B2B sponsorship execution to managing partnership workflows and leading an external relations team at AIESEC in Vietnam (FHN Branch) and Dash for Impact.",
     exp_prog_1: "Key Account",
     exp_prog_2: "Team Leader (6)",
     exp1_date: "09/2026 – Present",
+    exp1_tag: "Current Role",
     exp1_role: "Senior Partnership Development Executive & B2B Sales Team Leader",
     exp1_b1: "Lead and coordinate a 6-member external relations team.",
     exp1_b2: "Directly monitor, observe, and manage partnership workflows and delivery timelines.",
     exp1_b3: "Directly approach and collaborate with corporate partners to support projects.",
+    exp1_kpi_1: "6 Team Members",
+    exp1_kpi_2: "B2B Workflow Ops",
     exp2_date: "11/2025 – 08/2026",
+    exp2_tag: "10 Months",
     exp2_role: "Key Account Executive & Sale B2B Executive",
     exp2_b1: "Secured 13M VND in cash alongside in-kind sponsorships totaling nearly 50M VND.",
     exp2_b2: "Directly pitched, negotiated B2B sponsorships, and partnered with businesses on project execution.",
+    exp2_kpi_1: "13M Cash",
+    exp2_kpi_2: "~50M In-Kind",
 
     edu_title: "University education",
     edu_school: "Foreign Trade University (FTU)",
@@ -340,11 +380,7 @@ const TRANSLATIONS = {
     contact_title: "Ready to connect for internship opportunities",
     contact_lead:
       "Looking forward to discussing Business Analyst internship opportunities and digital business analytics projects.",
-    intent_label: "Quick topic selector:",
-    intent_1: "BA Internship",
-    intent_2: "Data / Project Collaboration",
-    intent_3: "Partnership Inquiry",
-    contact_btn_email: "Email with Selected Topic",
+    contact_btn_email: "Send email",
     contact_email_label: "Email",
     contact_phone_label: "Phone",
     contact_address_label: "Address",
@@ -493,19 +529,6 @@ const PROJECT_DETAILS = {
   },
 };
 
-const INTENT_SUBJECTS = {
-  vi: {
-    intern: "Trao đổi cơ hội Thực tập Business Analyst — Trần Hoàng Bách",
-    project: "Trao đổi hợp tác dự án phân tích dữ liệu — Trần Hoàng Bách",
-    partner: "Kết nối đối ngoại & tài trợ — Trần Hoàng Bách",
-  },
-  en: {
-    intern: "Business Analyst Internship Opportunity — Trần Hoàng Bách",
-    project: "Data & Project Collaboration — Trần Hoàng Bách",
-    partner: "Partnership Inquiry — Trần Hoàng Bách",
-  },
-};
-
 (function initDynamicPortfolio() {
   const htmlEl = document.documentElement;
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -524,7 +547,6 @@ const INTENT_SUBJECTS = {
   let currentTheme = localStorage.getItem("portfolio_theme") === "dark" ? "dark" : "light";
   let activeProjectIndex = 0;
   let activeWfStep = 0;
-  let activeIntent = "intern";
   let whWords = [];
   let toastTimer = null;
 
@@ -696,29 +718,7 @@ const INTENT_SUBJECTS = {
   }
 
   /* ------------------------------------------------------------------------
-     6. Recruiter Intent Selector
-     ------------------------------------------------------------------------ */
-  const contactMailBtn = document.getElementById("contactMailBtn");
-
-  function updateContactIntent(intent) {
-    activeIntent = intent;
-    const subject = INTENT_SUBJECTS[currentLang][intent] || INTENT_SUBJECTS[currentLang].intern;
-    if (contactMailBtn) {
-      contactMailBtn.href = `mailto:tranbachhoanginfo02072007@gmail.com?subject=${encodeURIComponent(subject)}`;
-    }
-    document.querySelectorAll(".intent-chip").forEach((chip) => {
-      chip.classList.toggle("is-active", chip.getAttribute("data-intent") === intent);
-    });
-  }
-
-  document.querySelectorAll(".intent-chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      updateContactIntent(chip.getAttribute("data-intent"));
-    });
-  });
-
-  /* ------------------------------------------------------------------------
-     7. Theme & Language Switching
+     6. Theme & Language Switching
      ------------------------------------------------------------------------ */
   function applyTheme(theme) {
     currentTheme = theme;
@@ -751,7 +751,6 @@ const INTENT_SUBJECTS = {
     buildWordHighlightSpans();
     renderWorkflowStep(activeWfStep);
     renderStage(activeProjectIndex, false);
-    updateContactIntent(activeIntent);
     positionIndicator(document.getElementById("skillsFilterBar"));
     positionIndicator(document.getElementById("certFilterBar"));
   }
@@ -1000,7 +999,8 @@ const INTENT_SUBJECTS = {
 
   const sections = document.querySelectorAll("main section[id]");
   const navLinks = document.querySelectorAll(".nav-desktop .nav-link");
-  if ("IntersectionObserver" in window && sections.length && navLinks.length) {
+  const railDots = document.querySelectorAll("#sectionRail .rail-dot");
+  if ("IntersectionObserver" in window && sections.length && (navLinks.length || railDots.length)) {
     const navObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -1010,11 +1010,78 @@ const INTENT_SUBJECTS = {
             navLinks.forEach((link) => {
               link.classList.toggle("is-current", link.getAttribute("href") === `#${mappedId}`);
             });
+            railDots.forEach((dot) => {
+              dot.classList.toggle("is-active", dot.getAttribute("data-rail-target") === id);
+            });
           }
         });
       },
       { rootMargin: "-38% 0px -52% 0px" }
     );
     sections.forEach((sec) => navObserver.observe(sec));
+  }
+
+  /* ------------------------------------------------------------------------
+     14. Scroll-Triggered Reveal, GPA Ring Animation & Cursor Card Spotlight
+     ------------------------------------------------------------------------ */
+  const revealEls = document.querySelectorAll("[data-reveal]");
+  const gpaRingArc = document.getElementById("gpaRingArc");
+
+  function revealVisibleElements() {
+    const triggerBottom = window.innerHeight * 0.96;
+    revealEls.forEach((el) => {
+      if (!el.classList.contains("is-revealed") && el.getBoundingClientRect().top <= triggerBottom) {
+        el.classList.add("is-revealed");
+      }
+    });
+  }
+
+  if (!prefersReduced && "IntersectionObserver" in window && revealEls.length) {
+    document.documentElement.classList.add("has-reveal-js");
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.01, rootMargin: "80px 0px -10px 0px" }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+    window.addEventListener("scroll", revealVisibleElements, { passive: true });
+    revealVisibleElements();
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-revealed"));
+  }
+
+  if (gpaRingArc) {
+    if (!prefersReduced && "IntersectionObserver" in window) {
+      const ringObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              gpaRingArc.classList.add("is-drawn");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.35 }
+      );
+      ringObserver.observe(gpaRingArc);
+    } else {
+      gpaRingArc.classList.add("is-drawn");
+    }
+  }
+
+  if (!prefersReduced && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.querySelectorAll(".interactive-glow").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${(e.clientX - rect.left).toFixed(1)}px`);
+        card.style.setProperty("--my", `${(e.clientY - rect.top).toFixed(1)}px`);
+      });
+    });
   }
 })();

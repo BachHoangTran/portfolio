@@ -68,6 +68,34 @@
   <!-- Top Scroll Progress Hairline -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
+  <!-- Desktop Floating Section Rail (Quick Jump + Live Scroll Indicator) -->
+  <nav class="section-rail" id="sectionRail" aria-label="Điều hướng nhanh theo mục">
+    <a href="#hero" class="rail-dot is-active" data-rail-target="hero">
+      <span class="rail-tooltip mono" data-i18n="rail_hero">Tổng quan</span>
+    </a>
+    <a href="#about" class="rail-dot" data-rail-target="about">
+      <span class="rail-tooltip mono" data-i18n="nav_about">Giới thiệu</span>
+    </a>
+    <a href="#skills" class="rail-dot" data-rail-target="skills">
+      <span class="rail-tooltip mono" data-i18n="nav_skills">Kỹ năng</span>
+    </a>
+    <a href="#projects" class="rail-dot" data-rail-target="projects">
+      <span class="rail-tooltip mono" data-i18n="nav_projects">Dự án</span>
+    </a>
+    <a href="#experience" class="rail-dot" data-rail-target="experience">
+      <span class="rail-tooltip mono" data-i18n="nav_experience">Kinh nghiệm</span>
+    </a>
+    <a href="#education" class="rail-dot" data-rail-target="education">
+      <span class="rail-tooltip mono" data-i18n="nav_education">Học vấn</span>
+    </a>
+    <a href="#certificates" class="rail-dot" data-rail-target="certificates">
+      <span class="rail-tooltip mono" data-i18n="nav_certificates">Chứng chỉ</span>
+    </a>
+    <a href="#contact" class="rail-dot" data-rail-target="contact">
+      <span class="rail-tooltip mono" data-i18n="nav_contact">Liên hệ</span>
+    </a>
+  </nav>
+
   <!-- Tactile Floating Header (5 streamlined links + controls) -->
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -194,6 +222,9 @@
         <div class="hero-visual" id="heroStage">
           <div class="studio-plate-wrap">
             <div class="plate-offset-frame" aria-hidden="true"></div>
+            <div class="plate-corner-marks" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
             <div class="studio-plate">
               <img
                 src="assets/images/hero-studio.jpg"
@@ -296,7 +327,11 @@
             </div>
           </div>
 
-          <div class="about-narrative-col">
+          <div class="about-narrative-col" data-reveal>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_about">01 · GIỚI THIỆU</span>
+            </div>
             <h2 class="section-title" data-i18n="about_title">Nền tảng kinh doanh số &amp; tư duy phân tích</h2>
 
             <p class="word-highlight-statement" id="wordHighlightStatement" data-i18n="about_statement">
@@ -351,8 +386,14 @@
     <!-- 3. SKILLS SECTION -->
     <section class="section" id="skills">
       <div class="container">
-        <div class="section-head-split">
-          <h2 class="section-title" data-i18n="skills_title">Công cụ, nghiệp vụ &amp; ngôn ngữ</h2>
+        <div class="section-head-split" data-reveal>
+          <div>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_skills">02 · KỸ NĂNG CỐT LÕI</span>
+            </div>
+            <h2 class="section-title" data-i18n="skills_title">Công cụ, nghiệp vụ &amp; ngôn ngữ</h2>
+          </div>
           <div class="filter-bar" role="tablist" aria-label="Lọc nhóm kỹ năng" id="skillsFilterBar">
             <span class="filter-indicator" aria-hidden="true"></span>
             <button type="button" class="filter-tab is-active" data-skill-filter="all" data-i18n="filter_all">Tất cả</button>
@@ -363,13 +404,16 @@
         </div>
 
         <div class="skills-ledger" id="skillsLedger">
-          <div class="skill-lane" data-skill-group="data">
-            <div class="lane-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
+          <div class="skill-lane interactive-glow" data-skill-group="data" data-reveal>
+            <div class="lane-top-row">
+              <div class="lane-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <span class="lane-kicker mono">01 · ANALYTICS</span>
             </div>
             <h3 class="lane-title" data-i18n="skill_cat_1">Dữ liệu &amp; Công cụ số</h3>
             <p class="lane-desc" data-i18n="skill_desc_1">
@@ -386,14 +430,17 @@
             </ul>
           </div>
 
-          <div class="skill-lane" data-skill-group="ops">
-            <div class="lane-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
+          <div class="skill-lane interactive-glow" data-skill-group="ops" data-reveal>
+            <div class="lane-top-row">
+              <div class="lane-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="lane-kicker mono">02 · OPERATIONS</span>
             </div>
             <h3 class="lane-title" data-i18n="skill_cat_2">Kinh doanh &amp; Vận hành B2B</h3>
             <p class="lane-desc" data-i18n="skill_desc_2">
@@ -408,13 +455,16 @@
             </ul>
           </div>
 
-          <div class="skill-lane" data-skill-group="lang">
-            <div class="lane-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-              </svg>
+          <div class="skill-lane interactive-glow" data-skill-group="lang" data-reveal>
+            <div class="lane-top-row">
+              <div class="lane-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <span class="lane-kicker mono">03 · COMMUNICATION</span>
             </div>
             <h3 class="lane-title" data-i18n="skill_cat_3">Giao tiếp &amp; Ngoại ngữ</h3>
             <p class="lane-desc" data-i18n="skill_desc_3">
@@ -429,14 +479,63 @@
             </ul>
           </div>
         </div>
+
+        <!-- Compact BA Synthesis Strip (Interactive Pillar Connector) -->
+        <div class="ba-pillar-strip" data-reveal>
+          <div class="ba-pillar-item">
+            <span class="ba-pillar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="pillar_1_title">Làm sạch &amp; Cấu trúc hóa</strong>
+              <span data-i18n="pillar_1_sub">Google Colab · Excel MOS 812</span>
+            </div>
+          </div>
+          <span class="ba-pillar-arrow mono" aria-hidden="true">→</span>
+          <div class="ba-pillar-item">
+            <span class="ba-pillar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20V10"></path>
+                <path d="M18 20V4"></path>
+                <path d="M6 20v-4"></path>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="pillar_2_title">Phân tích &amp; Tối ưu quy trình</strong>
+              <span data-i18n="pillar_2_sub">Claude · Vibe-coding · Tracking</span>
+            </div>
+          </div>
+          <span class="ba-pillar-arrow mono" aria-hidden="true">→</span>
+          <div class="ba-pillar-item">
+            <span class="ba-pillar-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </span>
+            <div>
+              <strong data-i18n="pillar_3_title">Đề xuất &amp; Thuyết phục B2B</strong>
+              <span data-i18n="pillar_3_sub">IELTS 7.0 · Partnership Execution</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- 4. PROJECTS SECTION (Unified Interactive Showcase + Visual 4-Card Dock + Lightbox Zoom) -->
     <section class="section section-surface bg-dot-grid" id="projects">
       <div class="container">
-        <div class="section-head-split">
+        <div class="section-head-split" data-reveal>
           <div>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_projects">03 · DỰ ÁN &amp; CUỘC THI</span>
+            </div>
             <h2 class="section-title" data-i18n="projects_title">Dự án &amp; cuộc thi tiêu biểu</h2>
             <p class="section-subtitle" data-i18n="projects_sub">Chọn dự án bên dưới hoặc dùng phím mũi tên ← → để chuyển màn hình trình chiếu và số liệu chi tiết.</p>
           </div>
@@ -633,7 +732,7 @@
         </div>
 
         <!-- Interactive Impact Trajectory Chart (Grounded 100% in real numbers, synced with Project cards!) -->
-        <div class="impact-chart-card" aria-label="Tổng hợp thành tích qua các chương trình">
+        <div class="impact-chart-card interactive-glow" data-reveal aria-label="Tổng hợp thành tích qua các chương trình">
           <div class="impact-chart-head">
             <div>
               <span class="impact-kicker mono" data-i18n="impact_kicker">BA DATA SNAPSHOT · 2025–2026</span>
@@ -682,7 +781,11 @@
     <section class="section" id="experience">
       <div class="container">
         <div class="exp-layout">
-          <div class="exp-sticky-col">
+          <div class="exp-sticky-col" data-reveal>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_experience">04 · KINH NGHIỆM</span>
+            </div>
             <h2 class="section-title" data-i18n="exp_title">Kinh nghiệm làm việc &amp; lãnh đạo</h2>
             <p class="exp-summary" data-i18n="exp_lead">
               Lộ trình phát triển từ thành viên phụ trách tài trợ B2B đến vai trò quản lý quy trình và dẫn dắt đội ngũ đối ngoại tại AIESEC in Vietnam (FHN Branch) và Dash for Impact.
@@ -700,11 +803,12 @@
             </div>
 
             <ol class="timeline">
-              <li class="timeline-item is-current-role">
+              <li class="timeline-item is-current-role" data-reveal>
                 <div class="timeline-marker is-live" aria-hidden="true"></div>
-                <div class="timeline-card">
+                <div class="timeline-card interactive-glow">
                   <div class="timeline-date mono">
                     <span data-i18n="exp1_date">09/2026 – Hiện tại</span>
+                    <span class="timeline-badge is-live" data-i18n="exp1_tag">Đang đảm nhiệm</span>
                   </div>
                   <h3 class="timeline-role" data-i18n="exp1_role">Senior Partnership Development Executive &amp; B2B Sales Team Leader</h3>
                   <p class="timeline-org">AIESEC in Vietnam (FHN Branch) · Dash for Impact</p>
@@ -713,14 +817,19 @@
                     <li data-i18n="exp1_b2">Theo dõi, giám sát quy trình và quản lý tiến độ xuyên suốt các hoạt động đối ngoại.</li>
                     <li data-i18n="exp1_b3">Trực tiếp tiếp cận và làm việc cùng doanh nghiệp để đồng hành, hỗ trợ dự án.</li>
                   </ul>
+                  <div class="timeline-kpi-row mono">
+                    <span class="timeline-kpi" data-i18n="exp1_kpi_1">6 thành viên</span>
+                    <span class="timeline-kpi" data-i18n="exp1_kpi_2">Quản lý quy trình B2B</span>
+                  </div>
                 </div>
               </li>
 
-              <li class="timeline-item">
+              <li class="timeline-item" data-reveal>
                 <div class="timeline-marker" aria-hidden="true"></div>
-                <div class="timeline-card">
+                <div class="timeline-card interactive-glow">
                   <div class="timeline-date mono">
                     <span data-i18n="exp2_date">11/2025 – 08/2026</span>
+                    <span class="timeline-badge" data-i18n="exp2_tag">10 tháng</span>
                   </div>
                   <h3 class="timeline-role" data-i18n="exp2_role">Key Account Executive &amp; Sale B2B Executive</h3>
                   <p class="timeline-org">AIESEC in Vietnam (FHN Branch) · Dash for Impact</p>
@@ -728,6 +837,10 @@
                     <li data-i18n="exp2_b1">Kêu gọi tài trợ đạt 13 triệu đồng hiện kim cùng hiện vật với tổng giá trị gần 50 triệu đồng.</li>
                     <li data-i18n="exp2_b2">Trực tiếp mời gọi, đàm phán B2B và phối hợp cùng doanh nghiệp triển khai tài trợ dự án.</li>
                   </ul>
+                  <div class="timeline-kpi-row mono">
+                    <span class="timeline-kpi" data-i18n="exp2_kpi_1">13M Hiện kim</span>
+                    <span class="timeline-kpi" data-i18n="exp2_kpi_2">~50M Hiện vật</span>
+                  </div>
                 </div>
               </li>
             </ol>
@@ -740,28 +853,50 @@
     <section class="section section-surface" id="education">
       <div class="container">
         <div class="edu-split">
-          <div>
+          <div data-reveal>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_education">05 · HỌC VẤN ĐẠI HỌC</span>
+            </div>
             <h2 class="section-title" data-i18n="edu_title">Học vấn đại học</h2>
             <p class="edu-period mono">08/2025 – 08/2029</p>
             <h3 class="edu-school" data-i18n="edu_school">Trường Đại học Ngoại thương (FTU)</h3>
             <p class="edu-major" data-i18n="edu_major">Cử nhân Kinh doanh số Toàn cầu (ĐHNNQT Kinh Doanh Số)</p>
             <ul class="edu-highlights">
-              <li data-i18n="edu_h1">Sinh viên năm 2 — Khóa K64</li>
-              <li data-i18n="edu_h2">Lớp phó lớp hành chính</li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span data-i18n="edu_h1">Sinh viên năm 2 — Khóa K64</span>
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                <span data-i18n="edu_h2">Lớp phó lớp hành chính</span>
+              </li>
             </ul>
           </div>
 
-          <div class="edu-gpa-panel">
-            <div class="gpa-ring-wrap" aria-hidden="true">
-              <svg class="gpa-ring-svg" viewBox="0 0 120 120">
-                <circle class="gpa-ring-bg" cx="60" cy="60" r="50" />
-                <circle class="gpa-ring-arc" cx="60" cy="60" r="50" />
-              </svg>
-              <strong class="edu-gpa-val mono">3.36</strong>
-            </div>
-            <div class="gpa-text-col">
-              <span class="edu-gpa-label mono">GPA / 4.0 · FTU K64</span>
-              <span class="edu-gpa-note" data-i18n="edu_gpa_note">Kinh doanh số Toàn cầu</span>
+          <div class="edu-panel-wrap" data-reveal>
+            <div class="edu-dot-decor" aria-hidden="true"></div>
+            <div class="edu-gpa-panel interactive-glow" id="eduGpaPanel">
+              <div class="gpa-ring-wrap" aria-hidden="true">
+                <svg class="gpa-ring-svg" viewBox="0 0 120 120">
+                  <circle class="gpa-ring-bg" cx="60" cy="60" r="50" />
+                  <circle class="gpa-ring-arc" id="gpaRingArc" cx="60" cy="60" r="50" />
+                </svg>
+                <strong class="edu-gpa-val mono">3.36</strong>
+              </div>
+              <div class="gpa-text-col">
+                <span class="edu-gpa-label mono">GPA / 4.0 · FTU K64</span>
+                <span class="edu-gpa-note" data-i18n="edu_gpa_note">Kinh doanh số Toàn cầu</span>
+                <span class="edu-gpa-scale mono">84.0% Scale</span>
+              </div>
             </div>
           </div>
         </div>
@@ -771,8 +906,14 @@
     <!-- 7. CERTIFICATES SECTION -->
     <section class="section" id="certificates">
       <div class="container">
-        <div class="section-head-split">
-          <h2 class="section-title" data-i18n="cert_title">Chứng chỉ ngoại ngữ &amp; tin học</h2>
+        <div class="section-head-split" data-reveal>
+          <div>
+            <div class="section-eyebrow mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_certificates">06 · CHỨNG CHỈ</span>
+            </div>
+            <h2 class="section-title" data-i18n="cert_title">Chứng chỉ ngoại ngữ &amp; tin học</h2>
+          </div>
           <div class="filter-bar" role="tablist" aria-label="Lọc chứng chỉ" id="certFilterBar">
             <span class="filter-indicator" aria-hidden="true"></span>
             <button type="button" class="filter-tab is-active" data-cert-filter="all" data-i18n="filter_all">Tất cả</button>
@@ -781,71 +922,147 @@
           </div>
         </div>
 
-        <ul class="cert-ledger" id="certLedger">
+        <ul class="cert-ledger" id="certLedger" data-reveal>
           <li class="cert-row" data-cert-type="lang">
             <span class="cert-year mono">2024</span>
-            <strong class="cert-title">IELTS</strong>
+            <div class="cert-main-col">
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <strong class="cert-title">IELTS</strong>
+            </div>
             <span class="cert-cat" data-i18n="cert_tag_lang">Ngoại ngữ</span>
-            <span class="cert-result mono">7.0 / 9.0</span>
+            <div class="cert-score-col">
+              <span class="cert-result mono">7.0 / 9.0</span>
+              <div class="cert-meter" aria-hidden="true"><span style="--cw: 78%"></span></div>
+            </div>
           </li>
           <li class="cert-row" data-cert-type="lang">
             <span class="cert-year mono" data-i18n="cert_tag_cn">Tiếng Trung</span>
-            <strong class="cert-title">HSK 3</strong>
+            <div class="cert-main-col">
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 8l6 6"></path>
+                  <path d="M4 14l6-6 2-3"></path>
+                  <path d="M2 5h12"></path>
+                  <path d="M7 2h1"></path>
+                  <path d="M22 22l-5-10-5 10"></path>
+                  <path d="M14 18h6"></path>
+                </svg>
+              </span>
+              <strong class="cert-title">HSK 3</strong>
+            </div>
             <span class="cert-cat" data-i18n="cert_tag_lang">Ngoại ngữ</span>
-            <span class="cert-result" data-i18n="cert_hsk_sub">Chứng chỉ HSK cấp 3</span>
+            <div class="cert-score-col">
+              <span class="cert-result" data-i18n="cert_hsk_sub">Chứng chỉ HSK cấp 3</span>
+              <div class="cert-meter" aria-hidden="true"><span style="--cw: 60%"></span></div>
+            </div>
           </li>
           <li class="cert-row" data-cert-type="office">
             <span class="cert-year mono">2024</span>
-            <strong class="cert-title">MOS Microsoft Excel (Office 2019)</strong>
+            <div class="cert-main-col">
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M3 9h18M9 21V9"></path>
+                </svg>
+              </span>
+              <strong class="cert-title">MOS Microsoft Excel (Office 2019)</strong>
+            </div>
             <span class="cert-cat">Microsoft Office</span>
-            <span class="cert-result mono">812 / 1000</span>
+            <div class="cert-score-col">
+              <span class="cert-result mono">812 / 1000</span>
+              <div class="cert-meter" aria-hidden="true"><span style="--cw: 81.2%"></span></div>
+            </div>
           </li>
           <li class="cert-row" data-cert-type="office">
             <span class="cert-year mono">2024</span>
-            <strong class="cert-title">MOS Microsoft Word (Office 2016)</strong>
+            <div class="cert-main-col">
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </span>
+              <strong class="cert-title">MOS Microsoft Word (Office 2016)</strong>
+            </div>
             <span class="cert-cat">Microsoft Office</span>
-            <span class="cert-result mono">868 / 1000</span>
+            <div class="cert-score-col">
+              <span class="cert-result mono">868 / 1000</span>
+              <div class="cert-meter" aria-hidden="true"><span style="--cw: 86.8%"></span></div>
+            </div>
           </li>
           <li class="cert-row" data-cert-type="office">
             <span class="cert-year mono">2023</span>
-            <strong class="cert-title">MOS Microsoft PowerPoint (Office 2016)</strong>
+            <div class="cert-main-col">
+              <span class="cert-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <strong class="cert-title">MOS Microsoft PowerPoint (Office 2016)</strong>
+            </div>
             <span class="cert-cat">Microsoft Office</span>
-            <span class="cert-result mono">700 / 1000</span>
+            <div class="cert-score-col">
+              <span class="cert-result mono">700 / 1000</span>
+              <div class="cert-meter" aria-hidden="true"><span style="--cw: 70%"></span></div>
+            </div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- 8. CONTACT SECTION (Recruiter Quick-Intent Selector + Full Contact Details) -->
-    <section class="section section-inverse" id="contact">
+    <!-- 8. CONTACT SECTION (Full Contact Details) -->
+    <section class="section section-inverse bg-dot-grid-inv" id="contact">
       <div class="ambient-orb orb-contact" aria-hidden="true"></div>
       <div class="container contact-container">
         <div class="contact-layout">
-          <div class="contact-intro">
+          <div class="contact-intro" data-reveal>
+            <div class="section-eyebrow section-eyebrow-inv mono">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="eyebrow_contact">07 · LIÊN HỆ</span>
+            </div>
             <h2 class="section-title" data-i18n="contact_title">Sẵn sàng trao đổi cho cơ hội thực tập</h2>
             <p class="contact-lead" data-i18n="contact_lead">
               Rất mong được kết nối cùng anh/chị cho vị trí Thực tập sinh Business Analyst cũng như các dự án phân tích kinh doanh số.
             </p>
 
-            <!-- Recruiter Interactive Intent Selector (builds tailored mailto link in 1 click) -->
-            <div class="intent-box">
-              <span class="intent-label mono" data-i18n="intent_label">Chọn nhanh chủ đề trao đổi:</span>
-              <div class="intent-chips" role="group" aria-label="Chủ đề liên hệ">
-                <button type="button" class="intent-chip is-active" data-intent="intern" data-i18n="intent_1">Thực tập Business Analyst</button>
-                <button type="button" class="intent-chip" data-intent="project" data-i18n="intent_2">Hợp tác dự án / Data</button>
-                <button type="button" class="intent-chip" data-intent="partner" data-i18n="intent_3">Kết nối đối ngoại</button>
-              </div>
-            </div>
-
             <div class="contact-cta-row">
-              <a id="contactMailBtn" href="mailto:tranbachhoanginfo02072007@gmail.com?subject=Trao%20%C4%91%E1%BB%95i%20c%C6%A1%20h%E1%BB%99i%20Th%E1%BB%B1c%20t%E1%BA%ADp%20Business%20Analyst" class="btn btn-inverse-primary" data-i18n="contact_btn_email">Gửi email theo chủ đề đã chọn</a>
-              <a href="Tran-Hoang-Bach-TopCV.vn-261126.163138.pdf" download class="btn btn-inverse-secondary" data-i18n="hero_download_cv">Tải CV (PDF)</a>
+              <a href="mailto:tranbachhoanginfo02072007@gmail.com" class="btn btn-inverse-primary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-i18n="contact_btn_email">Gửi email</span>
+              </a>
+              <a href="Tran-Hoang-Bach-TopCV.vn-261126.163138.pdf" download class="btn btn-inverse-secondary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="hero_download_cv">Tải CV (PDF)</span>
+              </a>
             </div>
           </div>
 
-          <dl class="contact-list">
+          <dl class="contact-list" data-reveal>
             <div class="contact-item">
-              <dt data-i18n="contact_email_label">Email</dt>
+              <dt class="contact-dt-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-i18n="contact_email_label">Email</span>
+              </dt>
               <dd class="contact-dd-row">
                 <a class="inline-link" href="mailto:tranbachhoanginfo02072007@gmail.com">tranbachhoanginfo02072007@gmail.com</a>
                 <button type="button" class="copy-btn" data-copy="tranbachhoanginfo02072007@gmail.com" data-i18n="btn_copy">Sao chép</button>
@@ -853,7 +1070,12 @@
             </div>
 
             <div class="contact-item">
-              <dt data-i18n="contact_phone_label">Số điện thoại</dt>
+              <dt class="contact-dt-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span data-i18n="contact_phone_label">Số điện thoại</span>
+              </dt>
               <dd class="contact-dd-row">
                 <a class="inline-link mono" href="tel:0397275300">0397275300</a>
                 <button type="button" class="copy-btn" data-copy="0397275300" data-i18n="btn_copy">Sao chép</button>
@@ -861,7 +1083,14 @@
             </div>
 
             <div class="contact-item">
-              <dt>LinkedIn</dt>
+              <dt class="contact-dt-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </dt>
               <dd>
                 <a class="inline-link" href="https://www.linkedin.com/in/ho%C3%A0ng-b%C3%A1ch-tr%E1%BA%A7n-267a73378/" target="_blank" rel="noopener noreferrer">
                   linkedin.com/in/hoàng-bách-trần-267a73378
@@ -870,7 +1099,13 @@
             </div>
 
             <div class="contact-item">
-              <dt data-i18n="contact_address_label">Địa chỉ</dt>
+              <dt class="contact-dt-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span data-i18n="contact_address_label">Địa chỉ</span>
+              </dt>
               <dd data-i18n="contact_address_val">Tòa CT1, chung cư Nam Xa La, khu đô thị Xa La, Hà Đông, Hà Nội</dd>
             </div>
           </dl>
